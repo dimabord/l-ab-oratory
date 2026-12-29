@@ -45,22 +45,30 @@ scen = {
  "only top 1% spend more (+5% mean)": dict(whale_mult=1+0.05/share_top),
  "conversion +8%, spend -10%": dict(conv_mult=1.08, spend_mult=0.90),
 }
+SIMS = 4000
+SIZES = (20_000, 100_000)
+SEED = 42
+
+def run_row(name, n, sims=SIMS, seed=SEED):
+    """Simulate one scenario at one sample size and return its results line."""
+    kw = scen[name]
+    rng = np.random.default_rng(seed)
+    res = {m: [] for m in ("welch","mwu","winsor")}
+    for _ in range(sims):
+        a, b = draw(rng, n), draw(rng, n, **kw)
+        res["welch"].append(welch(a,b,n)); res["mwu"].append(mwu(a,b,n)); res["winsor"].append(winsor(a,b,n))
+    true = kw.get("conv_mult",1)*kw.get("spend_mult",1)-1 if "whale_mult" not in kw else 0.05
+    line = f"{name:36s} true {true:+.1%} |"
+    for m, r in res.items():
+        p, d = np.array(r).T
+        sig = p < ALPHA
+        line += f" {m}: sig {sig.mean():.1%} (up {(sig&(d>0)).mean():.1%}, down {(sig&(d<0)).mean():.1%})"
+        if m != "mwu": line += f" est {d.mean()/base:+.2%}"
+        line += " |"
+    return line
+
 if __name__ == "__main__":
-    SIMS = 4000
-    for n in (20_000, 100_000):
+    for n in SIZES:
         print(f"\n=== n per group = {n}, sims = {SIMS}, baseline ARPU = {base:.2f}")
-        for name, kw in scen.items():
-            rng = np.random.default_rng(42)
-            res = {m: [] for m in ("welch","mwu","winsor")}
-            for _ in range(SIMS):
-                a, b = draw(rng, n), draw(rng, n, **kw)
-                res["welch"].append(welch(a,b,n)); res["mwu"].append(mwu(a,b,n)); res["winsor"].append(winsor(a,b,n))
-            true = kw.get("conv_mult",1)*kw.get("spend_mult",1)-1 if "whale_mult" not in kw else 0.05
-            line = f"{name:36s} true {true:+.1%} |"
-            for m, r in res.items():
-                p, d = np.array(r).T
-                sig = p < ALPHA
-                line += f" {m}: sig {sig.mean():.1%} (up {(sig&(d>0)).mean():.1%}, down {(sig&(d<0)).mean():.1%})"
-                if m != "mwu": line += f" est {d.mean()/base:+.2%}"
-                line += " |"
-            print(line, flush=True)
+        for name in scen:
+            print(run_row(name, n), flush=True)
