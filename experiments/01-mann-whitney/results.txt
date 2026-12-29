@@ -1,0 +1,14 @@
+
+=== n per group = 20000, sims = 4000, baseline ARPU = 6.19
+A/A (no effect)                      true +0.0% | welch: sig 4.5% (up 2.1%, down 2.5%) est -0.02% | mwu: sig 4.5% (up 2.3%, down 2.2%) | winsor: sig 4.8% (up 2.5%, down 2.2%) est +0.00% |
+all buyers spend +5%                 true +5.0% | welch: sig 8.2% (up 7.8%, down 0.5%) est +4.98% | mwu: sig 4.7% (up 2.6%, down 2.0%) | winsor: sig 10.4% (up 10.1%, down 0.3%) est +2.07% |
+conversion +5%                       true +5.0% | welch: sig 7.6% (up 7.0%, down 0.6%) est +4.81% | mwu: sig 36.9% (up 36.9%, down 0.0%) | winsor: sig 18.1% (up 18.0%, down 0.1%) est +3.13% |
+only top 1% spend more (+5% mean)    true +5.0% | welch: sig 7.1% (up 6.3%, down 0.7%) est +4.99% | mwu: sig 4.5% (up 2.3%, down 2.2%) | winsor: sig 4.8% (up 2.5%, down 2.2%) est +0.00% |
+conversion +8%, spend -10%           true -2.8% | welch: sig 5.7% (up 0.9%, down 4.8%) est -3.09% | mwu: sig 69.1% (up 69.1%, down 0.0%) | winsor: sig 5.0% (up 3.5%, down 1.5%) est +0.44% |
+
+=== n per group = 100000, sims = 4000, baseline ARPU = 6.19
+A/A (no effect)                      true +0.0% | welch: sig 5.4% (up 2.8%, down 2.6%) est +0.14% | mwu: sig 4.9% (up 2.7%, down 2.2%) | winsor: sig 5.0% (up 2.6%, down 2.4%) est +0.03% |
+all buyers spend +5%                 true +5.0% | welch: sig 23.2% (up 23.1%, down 0.1%) est +5.14% | mwu: sig 5.1% (up 3.6%, down 1.5%) | winsor: sig 34.3% (up 34.3%, down 0.0%) est +2.10% |
+conversion +5%                       true +5.0% | welch: sig 21.8% (up 21.7%, down 0.1%) est +5.00% | mwu: sig 96.1% (up 96.1%, down 0.0%) | winsor: sig 68.1% (up 68.1%, down 0.0%) est +3.23% |
+only top 1% spend more (+5% mean)    true +5.0% | welch: sig 19.9% (up 19.7%, down 0.1%) est +5.16% | mwu: sig 4.9% (up 2.8%, down 2.1%) | winsor: sig 5.0% (up 2.6%, down 2.4%) est +0.03% |
+conversion +8%, spend -10%           true -2.8% | welch: sig 11.1% (up 0.3%, down 10.7%) est -2.90% | mwu: sig 100.0% (up 100.0%, down 0.0%) | winsor: sig 6.7% (up 5.7%, down 1.0%) est +0.50% |
