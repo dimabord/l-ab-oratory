@@ -1,0 +1,32 @@
+.gitignore
+  s_a156ebc7e8a651::t_b380ced92c5669 1,3-28
+  s_a156ebc7e8a651::t_7da0cfc49f1964 2
+CLAUDE.md
+  s_a156ebc7e8a651::t_9ba611f44583c2 1-37
+README.md
+  s_a156ebc7e8a651::t_b41fa8e6cc1d08 1-9
+experiments/01-mann-whitney/results.txt
+  s_a156ebc7e8a651::t_593659c18e3d1b 1-14
+experiments/01-mann-whitney/scenario.yaml
+  s_a156ebc7e8a651::t_a3d21abc7db3cf 1-8
+requirements.txt
+  s_a156ebc7e8a651::t_44b9d98cfd7dce 1-5
+sim/sim.py
+  s_a156ebc7e8a651::t_1384a51ffcd646 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7f85a778e2471beb5869847657a376dba42fcbb4",
+  "prompts": {},
+  "sessions": {
+    "s_a156ebc7e8a651": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6909ff88-d0aa-4136-a863-ec7c83228a06",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "dimabord <dimabord@gmail.com>"
+    }
+  }
+}
