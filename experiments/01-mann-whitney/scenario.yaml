@@ -1,8 +1,0 @@
-# Not read by sim.py yet: target format for the engine.
-id: 01-more-buyers-smaller-checks
-control: {dist: zero_lognormal, conversion: 0.10, mu: 3.0, sigma: 1.5}
-effect:  {conversion_mult: 1.08, spend_mult: 0.90}
-methods: [welch, mann_whitney, winsor_p99]
-n_per_group: 100000
-sims: 4000
-seed: 42
