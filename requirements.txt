@@ -1,5 +1,6 @@
 numpy==2.4.6
 scipy==1.17.1
 matplotlib==3.11.2
-streamlit==1.69.0
 pyyaml==6.0.5
+fastapi==0.170.3
+uvicorn==0.58.0
