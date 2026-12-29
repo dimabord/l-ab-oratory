@@ -6,14 +6,34 @@
   <title>l(A/B)oratory</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" type="module"></script>
 </head>
 <body>
-  <main>
+  <header>
     <h1>l(A/B)oratory</h1>
-    <p class="byline">by Dima Bordiugov</p>
-    <p class="lead">Break your A/B tests before production does.</p>
-    <p>The simulator is being built. It will show how A/B testing techniques behave on
-      different metric distributions and uplifts, using synthetic data only.</p>
+    <p>by Dima Bordiugov</p>
+  </header>
+  <main>
+    <form id="form">
+      <label for="distribution">Distribution</label>
+      <select id="distribution"></select>
+      <p id="description" class="hint"></p>
+      <div id="parameters"></div>
+      <button id="build" type="submit" disabled>Build distribution</button>
+      <p id="error" role="alert" hidden></p>
+    </form>
+    <section aria-labelledby="chart-title">
+      <h2 id="chart-title">Density</h2>
+      <p id="subtitle" class="hint"></p>
+      <div id="chart"><p class="empty">Set the parameters and build the distribution.</p></div>
+      <details id="data" hidden>
+        <summary>Show data</summary>
+        <div class="table"><table>
+          <thead><tr><th scope="col">Value</th><th scope="col">Density</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </details>
+    </section>
   </main>
 </body>
 </html>
