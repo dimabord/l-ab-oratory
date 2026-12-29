@@ -1,0 +1,45 @@
+app/api/__init__.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1
+app/web/styles.css
+  s_a156ebc7e8a651::t_088742fbee00a1 1-30
+app/__init__.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1
+tests/test_app.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1-18
+app/api/routes.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1-8
+app/services/__init__.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1
+pytest.ini
+  s_a156ebc7e8a651::t_088742fbee00a1 2
+app/main.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1-13
+app/infra/__init__.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1
+app/web/index.html
+  s_a156ebc7e8a651::t_088742fbee00a1 1-19
+requirements.txt
+  s_a156ebc7e8a651::t_088742fbee00a1 5-6
+app/domain/__init__.py
+  s_a156ebc7e8a651::t_088742fbee00a1 1-4
+requirements-dev.txt
+  s_a156ebc7e8a651::t_088742fbee00a1 3
+README.md
+  s_a156ebc7e8a651::t_088742fbee00a1 9-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "805f577b33bd464af03f1e1eadf6fc7497c4692b",
+  "prompts": {},
+  "sessions": {
+    "s_a156ebc7e8a651": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6909ff88-d0aa-4136-a863-ec7c83228a06",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "dimabord <dimabord@gmail.com>"
+    }
+  }
+}
