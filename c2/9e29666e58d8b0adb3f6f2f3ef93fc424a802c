@@ -1,0 +1,23 @@
+pytest.ini
+  s_a156ebc7e8a651::t_10c40690ea6e10 1-3
+requirements-dev.txt
+  s_a156ebc7e8a651::t_63ea03cb3b5eee 1-2
+requirements.txt
+  s_a156ebc7e8a651::t_2ad110add9967e 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c29e29666e58d8b0adb3f6f2f3ef93fc424a802c",
+  "prompts": {},
+  "sessions": {
+    "s_a156ebc7e8a651": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6909ff88-d0aa-4136-a863-ec7c83228a06",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "dimabord <dimabord@gmail.com>"
+    }
+  }
+}
